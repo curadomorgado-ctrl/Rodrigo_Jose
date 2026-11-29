@@ -1,7 +1,7 @@
 %% Ex 7 - Task space position control (P and PD) on an elliptical trajectory
 % Control law (slide 159 with Ki = 0, gravity compensation eq. 5.6, tau = J'F eq. 3.143):
 %   tau_c = g(q) + J'*[Kp*(Xd - X) + Kd*(dXd - dX)]      (Kd = 0 -> P control)
-clear; close all;
+clear all; clc; close all;
 modelo = 'Gr2_Ex7_2LinkRobot_TaskSpacePD';   % Simulink model (copy of Ex6)
 
 % Robot parameters [m1 m2 l1 l2 g0 Fv]

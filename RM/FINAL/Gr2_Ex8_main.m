@@ -23,8 +23,8 @@ q1 = atan2(yc, xc) - atan2(l2*sin(q2), l1 + l2*cos(q2));
 q0 = [q1; q2];
 
 %% 1) One case animated: slope 45 deg, PD
-theta = 130*pi/180;
-diagLine = [xc yc A theta f];
+theta = 130;
+diagLine = [xc yc A theta*pi/180 f];
 Kp = 100;  Kd = 10;
 out = sim(modelo, 'StopTime', Tsim);
-Gr2_PlotRobot(out, l1, l2, xc + A*cos(theta)*[-1 1], yc + A*sin(theta)*[-1 1]);
+Gr2_PlotRobot(out, l1, l2, xc + A*cos(theta*pi/180)*[-1 1], yc + A*sin(theta*pi/180)*[-1 1]);
