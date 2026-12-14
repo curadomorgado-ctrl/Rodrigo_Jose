@@ -2,11 +2,14 @@
 % tau_c = J'*[Kp*(Xd - X) - Kd*dX] + g(q)                  (5.6)
 % Wall: Fe = kex*(x - xe) for x > xe                       (5.9)
 clear all; clc; close all;
-modelo = 'Gr2_Ex9_2LinkRobot_Copmliance';   % Simulink model
+modelo = 'Gr2_Ex9_2LinkRobot_Compliance';   % Simulink model
 
 % Robot parameters [m1 m2 l1 l2 g0 Fv]
-m1 = 0.3;  m2 = 0.1;  l1 = 0.3;  l2 = 0.2;  g0 = 9.8;  Fv = 0.04;
+m1 = 0.3;  m2 = 0.1;  
+l1 = 0.3;  l2 = 0.2;  
+g0 = 9.8;  Fv = 0.04;
 modelParameters = [m1 m2 l1 l2 g0 Fv];
+
 q0  = [0; pi/2];                 % tip starts at (0.3, 0.2), in free space
 dq0 = [0; 0];
 
