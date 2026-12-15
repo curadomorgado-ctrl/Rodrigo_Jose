@@ -22,10 +22,10 @@ Gr3_PlotPoses3(out, L, qdp, dt);
 Kq  = 10;
 qdp = [80; -160; 80]*pi/180;
 out = sim(modelo, 'StopTime', Tsim);
-PlotPoses3(out, L, qdp, dt);
+Gr3_PlotPoses3(out, L, qdp, dt);
 
 %% Slide 184 - qdp = [90 -90 -90] deg
 Kq  = 10;
 qdp = [90; -90; -90]*pi/180;
 out = sim(modelo, 'StopTime', Tsim);
-PlotPoses3(out, L, qdp, dt);
+Gr3_PlotPoses3(out, L, qdp, dt);
